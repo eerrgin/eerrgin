@@ -1,5 +1,9 @@
 # Ergin Kaplan
 
+**Kişisel site:** [eerrgin.github.io](https://eerrgin.github.io/) · **Kişisel profil:** [Ergin Kaplan](https://eerrgin.github.io/ergin-kaplan/) · **GitHub:** [@eerrgin](https://github.com/eerrgin)
+
+İstanbul’da bağımsız web ve yazılım projeleri, tarayıcı tabanlı uygulamalar ve teknik deneyler geliştiriyorum. Bu profil, yayımladığım çalışmaların ve açık kaynak depolarımın giriş noktasıdır.
+
 Yazılıma yönelmiş ve öğrenmeye devam eden biriyim.
 
 Bir şeyleri deneyerek, hata ayıklayarak ve yeniden düzenleyerek öğreniyorum. Büyük iddialardan çok; ne yaptığını, nasıl kontrol edildiğini ve nerede sınırlı kaldığını açıkça anlatan küçük, işe yarar araçlar üretmek istiyorum.

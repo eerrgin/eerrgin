@@ -4,7 +4,7 @@
 
 **Kişisel web sitem:** [Ergin Kaplan](https://eerrgin.github.io/ergin-kaplan/) · **Proje ve deney alanım:** [Ergin Teknik Atölye](https://eerrgin.github.io/) · **GitHub:** [@eerrgin](https://github.com/eerrgin)
 
-Bir fikri yalnızca konuşmayı değil, çalışır bir örneğe dönüştürmeyi seviyorum. Web teknolojileri, Python, algoritmalar, performans ölçümü ve yapay zekâ konularında denemeler yapıyor; işe yarayanları açık kaynak olarak paylaşıyorum. Her denemem kusursuz olmak zorunda değil — ama ne yaptığını ve nerede durduğunu bilmek zorunda.
+Bir fikri yalnızca konuşmayı değil, çalışır bir örneğe dönüştürmeyi seviyorum. Web teknolojileri, Python, Rust, algoritmalar, performans ölçümü ve yapay zekâ konularında denemeler yapıyorum. Lisansı ve kapsamı açıkça belirlenmiş çalışmalarımı açık kaynak olarak paylaşıyor; diğer depolarda kullanım koşullarını ayrıca belirtiyorum. Her denemem kusursuz olmak zorunda değil — ama ne yaptığını ve nerede durduğunu bilmek zorunda.
 
 > “Kullandığınız yapay zekâ bile benden izler taşır.”
 
@@ -21,6 +21,14 @@ Kodla aram iyi; hatalarla ilişkim biraz daha uzun soluklu. Bir şey çalışmad
 - **[Resilience Lab](https://github.com/eerrgin/mycelforge/tree/main/resilience-lab)** — Bozuk veri, çevrimdışı kullanım, hata mesajları ve tarayıcı özellikleri gibi durumları sınamak için küçük, gözlemlenebilir testler.
 - **[Performans Laboratuvarı](https://eerrgin.github.io/performance-lab/)** — Algoritmaları aynı veri üzerinde karşılaştıran; süreleri, gereksiz hesaplamaları ve ölçümün sınırlarını tarayıcıda gösteren deney alanı.
 - **[Ergin Teknik Atölye](https://eerrgin.github.io/)** — Web deneyleri, teknik notlar, İstanbul arşivi ve farklı konulardaki küçük araştırmalar için kişisel çalışma alanım.
+
+## Lisans ve kullanım notu
+
+GitHub'da herkese açık olmak, bir projenin otomatik olarak serbestçe kopyalanabileceği veya yeniden dağıtılabileceği anlamına gelmez. MIT lisansı açıkça bulunan projelerim: [ImageForge](https://github.com/eerrgin/ImageForge), [ktrace-zero](https://github.com/eerrgin/ktrace-zero), [Tigerk](https://github.com/eerrgin/Tigerk) ve [Matematik ve Programlama](https://github.com/eerrgin/mathematics-and-programming).
+
+[Device Lab](https://github.com/eerrgin/Windows-mobile-test) deposunda açık kaynak lisansı verilmediği README'de belirtilir. [MycelForge](https://github.com/eerrgin/mycelforge) deposundaki lisans dosyaları yalnızca ilgili alt paketlerde bulunur; bunlar tüm depo için genel lisans olarak yorumlanmamalıdır. Ana [Ergin Lab sitesi](https://github.com/eerrgin/eerrgin.github.io) deposundaki `LICENSE-CODE.txt` de yalnızca kendi belirttiği yeni kod ve SVG kapsamını kapsar; tüm medya ve eski dosyaları kapsamaz.
+
+Üçüncü taraf kütüphaneler, görseller, yazı tipleri ve diğer medya kendi hak ve lisanslarına tabidir. Bir dosyanın depoda bulunması, onun tüm kullanım haklarının bana ait olduğu anlamına gelmez.
 
 ## Nasıl çalışırım?
 

@@ -41,3 +41,22 @@ Açık kaynak yaklaşımını, anlaşılır dokümantasyonu ve geri bildirimi ö
 Ergin Kaplan’ın GitHub profili; bağımsız yazılım geliştirme çalışmaları, açık kaynak projeleri, web uygulamaları, Python ve Rust denemeleri, Linux gözlemlenebilirliği, algoritma ve performans testleri ile teknik araştırmalarını bir araya getirir. Yeni araçlar öğrenmeye, fikirleri prototiplere dönüştürmeye ve öğrendiklerini paylaşmaya devam ediyorum.
 
 **Projeler:** [GitHub depolarım](https://github.com/eerrgin?tab=repositories) · **Kişisel sayfa:** [eerrgin.github.io/ergin-kaplan](https://eerrgin.github.io/ergin-kaplan/)
+
+
+## Yazılım yolculuğum: Hobbes OS/2'den GitHub'a
+
+Bugünkü GitHub profilim, tek bir platformda başlamış bir hikâyenin sonucu değil. Yazılımla ve açık paylaşım kültürüyle kurduğum ilişki; farklı dönemlerin arşivlerinde, geliştirici topluluklarında ve kod paylaşım alanlarında şekillendi. **Hobbes OS/2**, **Google Code**, **Gitorious** ve **CodePlex** benim için bu yolculuğun ayrı duraklarını temsil ediyor. Her biri, kendi döneminin araçlarını, topluluk alışkanlıklarını ve öğrenme biçimlerini tanımama yardımcı oldu.
+
+Hobbes OS/2 çevresindeki yazılım arşivi kültürü, bir işletim sistemi ekosisteminin küçük araçlarla, belgelerle ve kullanıcı katkılarıyla nasıl yaşadığını görmemi sağladı. Ardından Google Code dönemi; kaynak kodu, sürüm geçmişi, hata kayıtları ve proje belgelerini aynı yerde tutma fikrini daha yakından tanıdığım bir aşama oldu. Google, proje barındırma hizmetini 25 Ocak 2016'da kapattı ve veriler için salt okunur bir arşiv sundu. Bu kapanış, dijital üretimin yalnızca kod yazmaktan ibaret olmadığını; onu korumanın, belgelemenin ve gerektiğinde başka bir yere taşımanın da önemli olduğunu hatırlattı.
+
+Gitorious, Git tabanlı iş birliği ve depo paylaşımı kültürünü deneyimlediğim duraklardan biriydi. GitLab tarafından satın alınmasının ardından hizmet 2015'te kapanış sürecine girdi; eski içeriklerin bir bölümü salt okunur arşiv yaklaşımıyla korunmaya çalışıldı. CodePlex ise Microsoft ekosisteminde açık kaynak projelerini keşfetmek, incelemek ve paylaşmak için önemli bir buluşma alanıydı. Microsoft, CodePlex'i 15 Aralık 2017'de kapattı ve geliştiricileri projelerini GitHub gibi platformlara taşımaya yönlendirdi.
+
+Bu platformların her birinde geçirilen zaman, yalnızca araç öğrenmek değildi. Farklı proje yapılarını okumak, başkalarının çözümlerini incelemek, denemek, hata yapmak, yeniden kurmak ve teknik bilginin topluluk içinde nasıl büyüdüğünü gözlemlemekti. Bazı servisler kapandı, bazı arşivler erişim biçimini değiştirdi; fakat orada edinilen deneyim ve merak duygusu kaybolmadı.
+
+Bugün yolculuğumun güncel durağı **GitHub**. Burada bağımsız yazılım projelerimi, deneysel çalışmalarımı, teknik notlarımı ve uygun lisansla paylaşabildiğim açık kaynak üretimlerimi bir araya getiriyorum. Geçmişteki platformları geride bırakılmış isimler olarak değil, bugünkü çalışma disiplinimin oluşmasına katkı veren duraklar olarak görüyorum. Benim için asıl süreklilik platformlarda değil; öğrenmeye, üretmeye, belgelemeye ve paylaşmaya devam etmekte.
+
+Bu bölüm kişisel deneyimimi anlatır; adı geçen platformların kapanış tarihleri ise tarihsel kaynaklarla doğrulanmış genel bilgilerdir. Hobbes OS/2'yi bir kod barındırma servisiyle aynı kategoriye koymuyorum: o, bu yolculuğun arşiv ve yazılım topluluğu tarafındaki erken duraklarından biridir.
+
+**Geçmişin arşivleri, bugünün projeleri ve yarının denemeleri: yolculuk devam ediyor.**
+
+Kaynaklar: [Google Code Archive](https://code.google.com/archive/about) · [Google'ın kapanış duyurusu](https://opensource.googleblog.com/2015/03/farewell-to-google-code.html) · [Microsoft / CodePlex kapanış duyurusu](https://devblogs.microsoft.com/bharry/shutting-down-codeplex/) · [Gitorious arşiv duyurusu](https://gitorious.wordpress.com/)

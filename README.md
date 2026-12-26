@@ -12,8 +12,12 @@ Kodla aram iyi; hatalarla ilişkim biraz daha uzun soluklu. Bir şey çalışmad
 
 ## Neler geliştiriyorum?
 
+- **[ImageForge](https://github.com/eerrgin/ImageForge)** — Windows, Android ve tarayıcı için yerel görsel görüntüleme ve inceleme aracı. EXIF/GPS bilgilerini inceleme, metadata temizlenmiş kopya dışa aktarma ve benzer görsel arama özellikleri içerir. Android ve Windows indirmeleri proje sürüm sayfasında sunulur; Android paketi test imzalı, Windows paketi imzasızdır.
+- **[ktrace-zero](https://github.com/eerrgin/ktrace-zero)** — Linux üzerinde eBPF ile TCP gecikme örnekleri toplayan, Rust ile histogram oluşturan ve io_uring ile yerel ölçüm kayıtları yazan eğitim ve gözlem prototipi. Üretim izleme ajanı veya ağ güvenliği ürünü değildir.
+- **[Ergin Kaplan Device Lab](https://github.com/eerrgin/Windows-mobile-test)** — Tarayıcı üzerinden CPU/GPU iş yükü, bağlantı, ekran pikseli ve web API desteği gibi alanları inceleyen cihaz laboratuvarı. Donanım sıcaklığını doğrudan ölçtüğünü veya üretici düzeyinde teşhis yaptığını iddia etmez.
+- **[Matematik ve Programlama](https://github.com/eerrgin/mathematics-and-programming)** — Matematik, algoritmalar ve programlama arasındaki ilişkiyi Türkçe ve İngilizce anlatan ücretsiz, tarayıcı tabanlı öğrenme kaynağı.
 - **[Tigerk](https://github.com/eerrgin/Tigerk)** — Saf Python ile, harici makine öğrenmesi kütüphanesi kullanmadan temel sinir ağı ve geri yayılım kavramlarını görünür kılmayı amaçlayan eğitim odaklı bir deney.
-- **[MycelForge](https://github.com/eerrgin/mycelforge)** — Miselyum temelli biyomalzeme fikirlerini incelemek ve prototiplemek için geliştirdiğim deneysel çalışma.
+- **[MycelForge](https://github.com/eerrgin/mycelforge)** — Miselyum temelli biyomalzeme fikirlerini incelemek ve prototiplemek için geliştirdiğim deneysel çalışma. Üretilen formüller tarama tahminidir; laboratuvar ölçümü veya sertifikasyon yerine geçmez.
 - **[Resilience Lab](https://github.com/eerrgin/mycelforge/tree/main/resilience-lab)** — Bozuk veri, çevrimdışı kullanım, hata mesajları ve tarayıcı özellikleri gibi durumları sınamak için küçük, gözlemlenebilir testler.
 - **[Performans Laboratuvarı](https://eerrgin.github.io/performance-lab/)** — Algoritmaları aynı veri üzerinde karşılaştıran; süreleri, gereksiz hesaplamaları ve ölçümün sınırlarını tarayıcıda gösteren deney alanı.
 - **[Ergin Teknik Atölye](https://eerrgin.github.io/)** — Web deneyleri, teknik notlar, İstanbul arşivi ve farklı konulardaki küçük araştırmalar için kişisel çalışma alanım.
@@ -26,6 +30,6 @@ Açık kaynak yaklaşımını, anlaşılır dokümantasyonu ve geri bildirimi ö
 
 ## Ergin Kaplan hakkında
 
-Ergin Kaplan’ın GitHub profili; bağımsız yazılım geliştirme çalışmaları, açık kaynak projeleri, web uygulamaları, Python denemeleri, algoritma ve performans testleri ile teknik araştırmalarını bir araya getirir. Yeni araçlar öğrenmeye, fikirleri prototiplere dönüştürmeye ve öğrendiklerini paylaşmaya devam ediyorum.
+Ergin Kaplan’ın GitHub profili; bağımsız yazılım geliştirme çalışmaları, açık kaynak projeleri, web uygulamaları, Python ve Rust denemeleri, Linux gözlemlenebilirliği, algoritma ve performans testleri ile teknik araştırmalarını bir araya getirir. Yeni araçlar öğrenmeye, fikirleri prototiplere dönüştürmeye ve öğrendiklerini paylaşmaya devam ediyorum.
 
 **Projeler:** [GitHub depolarım](https://github.com/eerrgin?tab=repositories) · **Kişisel sayfa:** [eerrgin.github.io/ergin-kaplan](https://eerrgin.github.io/ergin-kaplan/)

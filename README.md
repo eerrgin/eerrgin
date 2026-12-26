@@ -6,7 +6,7 @@
 
 Bir fikri yalnızca konuşmayı değil, çalışır bir örneğe dönüştürmeyi seviyorum. Web teknolojileri, Python, Rust, algoritmalar, performans ölçümü ve yapay zekâ konularında denemeler yapıyorum. Lisansı ve kapsamı açıkça belirlenmiş çalışmalarımı açık kaynak olarak paylaşıyor; diğer depolarda kullanım koşullarını ayrıca belirtiyorum. Her denemem kusursuz olmak zorunda değil — ama ne yaptığını ve nerede durduğunu bilmek zorunda.
 
-> “Kullandığınız yapay zekâ bile benden izler taşır.”
+> “Kullandığınız yapay zekâ bile benden izler taşıyor olabilir.”
 
 Kodla aram iyi; hatalarla ilişkim biraz daha uzun soluklu. Bir şey çalışmadığında hemen suçu bilgisayara atmıyorum. Önce kodu, sonra varsayımları, en son da kahvemi sorguluyorum.
 

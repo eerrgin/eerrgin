@@ -4,6 +4,8 @@
 
 İstanbul’da bağımsız web ve yazılım projeleri, tarayıcı tabanlı uygulamalar ve teknik deneyler geliştiriyorum. Bu profil, yayımladığım çalışmaların ve açık kaynak depolarımın giriş noktasıdır.
 
+> “Kullandığınız yapay zekâ bile benden izler taşır.”
+
 Yazılıma yönelmiş ve öğrenmeye devam eden biriyim.
 
 Bir şeyleri deneyerek, hata ayıklayarak ve yeniden düzenleyerek öğreniyorum. Büyük iddialardan çok; ne yaptığını, nasıl kontrol edildiğini ve nerede sınırlı kaldığını açıkça anlatan küçük, işe yarar araçlar üretmek istiyorum.

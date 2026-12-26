@@ -43,20 +43,36 @@ Ergin Kaplan’ın GitHub profili; bağımsız yazılım geliştirme çalışmal
 **Projeler:** [GitHub depolarım](https://github.com/eerrgin?tab=repositories) · **Kişisel sayfa:** [eerrgin.github.io/ergin-kaplan](https://eerrgin.github.io/ergin-kaplan/)
 
 
-## Yazılım yolculuğum: Hobbes OS/2'den GitHub'a
 
-Bugünkü GitHub profilim, tek bir platformda başlamış bir hikâyenin sonucu değil. Yazılımla ve açık paylaşım kültürüyle kurduğum ilişki; farklı dönemlerin arşivlerinde, geliştirici topluluklarında ve kod paylaşım alanlarında şekillendi. **Hobbes OS/2**, **Google Code**, **Gitorious** ve **CodePlex** benim için bu yolculuğun ayrı duraklarını temsil ediyor. Her biri, kendi döneminin araçlarını, topluluk alışkanlıklarını ve öğrenme biçimlerini tanımama yardımcı oldu.
+## Ben Ergin Kaplan — Hobbes OS/2'den GitHub'a
 
-Hobbes OS/2 çevresindeki yazılım arşivi kültürü, bir işletim sistemi ekosisteminin küçük araçlarla, belgelerle ve kullanıcı katkılarıyla nasıl yaşadığını görmemi sağladı. Ardından Google Code dönemi; kaynak kodu, sürüm geçmişi, hata kayıtları ve proje belgelerini aynı yerde tutma fikrini daha yakından tanıdığım bir aşama oldu. Google, proje barındırma hizmetini 25 Ocak 2016'da kapattı ve veriler için salt okunur bir arşiv sundu. Bu kapanış, dijital üretimin yalnızca kod yazmaktan ibaret olmadığını; onu korumanın, belgelemenin ve gerektiğinde başka bir yere taşımanın da önemli olduğunu hatırlattı.
+Ben Ergin Kaplan. Burada gördüğünüz projelerin arkasında bir gecede ortaya çıkmış bir yazılım hikâyesi yok. Yolum; Hobbes OS/2'nin yazılım arşivi ve topluluk kültüründen Google Code'a, Gitorious'tan CodePlex'e, oradan bugünkü durağım GitHub'a uzandı. Platformlar değişti; ben de arada kendimi, kodumu ve sabrımı güncelledim.
 
-Gitorious, Git tabanlı iş birliği ve depo paylaşımı kültürünü deneyimlediğim duraklardan biriydi. GitLab tarafından satın alınmasının ardından hizmet 2015'te kapanış sürecine girdi; eski içeriklerin bir bölümü salt okunur arşiv yaklaşımıyla korunmaya çalışıldı. CodePlex ise Microsoft ekosisteminde açık kaynak projelerini keşfetmek, incelemek ve paylaşmak için önemli bir buluşma alanıydı. Microsoft, CodePlex'i 15 Aralık 2017'de kapattı ve geliştiricileri projelerini GitHub gibi platformlara taşımaya yönlendirdi.
+Hobbes OS/2 tarafı benim için eski yazılımların, küçük araçların ve paylaşım kültürünün izini sürmek demekti. Google Code döneminde proje sayfaları, sürüm geçmişleri, hata kayıtları ve dokümantasyonla daha fazla haşır neşir oldum. Gitorious'ta Git tabanlı iş birliği fikri iyice yerine oturdu. CodePlex ise Microsoft çevresindeki açık kaynak projelerini keşfetmek için ayrı bir duraktı.
 
-Bu platformların her birinde geçirilen zaman, yalnızca araç öğrenmek değildi. Farklı proje yapılarını okumak, başkalarının çözümlerini incelemek, denemek, hata yapmak, yeniden kurmak ve teknik bilginin topluluk içinde nasıl büyüdüğünü gözlemlemekti. Bazı servisler kapandı, bazı arşivler erişim biçimini değiştirdi; fakat orada edinilen deneyim ve merak duygusu kaybolmadı.
+Sonra dijital dünyanın klasik cümlesi geldi: “Bu hizmet artık kapanıyor.” Google Code 2016'da kapandı; Gitorious.org 2015'te kapanışa gidip salt okunur arşiv olarak korunmaya çalışıldı; CodePlex ise 2017'de kapandı. İnsan o günlerde şunu öğreniyor: Kodunu yedekle, belgelerini sakla, lisansını açık yaz ve tek bir platforma sonsuza kadar güvenme. Bulut dediğin şey de bazen yağmur gibi; bir bakmışsın servis gitmiş, elinde sadece şemsiye niyetine bir ZIP dosyası kalmış.
 
-Bugün yolculuğumun güncel durağı **GitHub**. Burada bağımsız yazılım projelerimi, deneysel çalışmalarımı, teknik notlarımı ve uygun lisansla paylaşabildiğim açık kaynak üretimlerimi bir araya getiriyorum. Geçmişteki platformları geride bırakılmış isimler olarak değil, bugünkü çalışma disiplinimin oluşmasına katkı veren duraklar olarak görüyorum. Benim için asıl süreklilik platformlarda değil; öğrenmeye, üretmeye, belgelemeye ve paylaşmaya devam etmekte.
+### Eski günlerden birkaç “Ergin klasiği”
 
-Bu bölüm kişisel deneyimimi anlatır; adı geçen platformların kapanış tarihleri ise tarihsel kaynaklarla doğrulanmış genel bilgilerdir. Hobbes OS/2'yi bir kod barındırma servisiyle aynı kategoriye koymuyorum: o, bu yolculuğun arşiv ve yazılım topluluğu tarafındaki erken duraklarından biridir.
+Küçük bir dürüstlük notu: Aşağıdaki sahneler, o dönemin geliştirici ruhundan esinlenen, benim ağzımdan yazılmış mizahi kurmaca hatıralardır. Belirli bir platformda gerçekten yaşandığını iddia ettiğim tarihsel olaylar veya doğrulanmış kişisel kayıtlar değiller. Ama eski kodla uğraşanların yüzünde tanıdık bir gülümseme bırakabilir:
 
-**Geçmişin arşivleri, bugünün projeleri ve yarının denemeleri: yolculuk devam ediyor.**
+- Bir projeyi yükleyip sayfayı yenilediğimde, kodun çalışmasından önce açıklama dosyasının benden daha çok ilgi gördüğünü fark ettiğim günler oldu diyelim. README'yi güncellemek bazen yazılımı güncellemekten daha uzun sürüyordu.
+- Bir hata raporuna “Bende çalışıyor” yazıp sonra kendi bilgisayarımda da çalışmadığını görmüşüm gibi düşünün. O an anladım: “Bende çalışıyor” teknik test değil, geliştiricinin kendine söylediği küçük bir duaymış.
+- Bir arşivi indirip içinden çıkan dosya adlarına bakarken “Bunu ben mi yazdım, yoksa ZIP dosyası benden intikam mı alıyor?” diye düşündüğüm bir sahne de var. Eski projelerde en gelişmiş özellik bazen dosyanın hangi klasörde olduğunu hatırlayabilmekti.
+- Bir platform salt okunur moda geçince elim refleksle Commit düğmesi arıyor. Düğme yok. Ben yine de ekrana baktım; belki utanır da geri gelir diye.
 
-Kaynaklar: [Google Code Archive](https://code.google.com/archive/about) · [Google'ın kapanış duyurusu](https://opensource.googleblog.com/2015/03/farewell-to-google-code.html) · [Microsoft / CodePlex kapanış duyurusu](https://devblogs.microsoft.com/bharry/shutting-down-codeplex/) · [Gitorious arşiv duyurusu](https://gitorious.wordpress.com/)
+Bunlar kurmaca küçük skeçler; gerçek olan tarafı ise eski platformlarda öğrenmenin, denemenin, hata ayıklamanın ve başkalarının ürettiklerinden ilham almanın geliştiriciyi büyütmesi.
+
+### Telif ve lisans: kimi tökezletir, kimi ileri taşır
+
+Yazılım dünyasında telif ve lisans meselesi bazen bir projeyi büyütür, bazen de geliştiricinin önüne ciddi engeller çıkarır. Lisansı belirsiz kodu “internette buldum, demek ki serbest” diye kullanmak; izinsiz görsel, font veya kütüphane eklemek; lisans şartlarını ve atıfları görmezden gelmek, kaldırma taleplerine, hukuki masraflara, itibar kaybına ve projenin durmasına kadar gidebilir. Buna karşılık lisansını baştan doğru seçen, bağımlılıklarını belgeleyen, katkı ve atıf kurallarına uyan geliştirici güven kazanır; başkalarının katkı vermesini ve projenin büyümesini kolaylaştırır.
+
+Benim çıkardığım ders basit: Bir kod parçasını bulmak, onu her şekilde kullanma hakkı vermez. Lisans dosyası süs değil; projenin kullanım kurallarını anlatan tabeladır. Tabelayı koymazsan herkes kendi yolunu doğru sanabilir. Ben de projelerimde kodun, görsellerin, fontların ve üçüncü taraf bileşenlerin haklarını ayrı ayrı gözetmeye; emin olmadığım şeyi kendi eserim gibi sunmamaya çalışıyorum.
+
+Bugün GitHub'da bağımsız projelerimi, deneysel çalışmalarımı, teknik notlarımı ve uygun lisansla paylaşabildiğim üretimlerimi bir araya getiriyorum. Meselem yalnızca çok depo açmak değil; çalışan, anlaşılır, belgelenmiş ve mümkün olduğunca dürüst projeler ortaya koymak. Öğrencileri ve yeni başlayanları korkutmak değil, “Ben de deneyebilirim” dedirtmek istiyorum.
+
+Kısacası: Eski platformlar kapandı, bazı bağlantılar 404 oldu, bazı ZIP'ler tarihe karıştı. Ama merak hâlâ ayakta. Ben Ergin Kaplan; bugün GitHub'dayım. Yarın başka bir araç çıkar, onu da kurcalarız. Yeter ki önce yedeğini alalım. :)
+
+*Not: Platformların tarihleri ve kapanış süreçleri kaynaklara dayanır. “Ergin klasiği” başlıklı sahneler ise açıkça mizahi kurmacadır; gerçek anı veya doğrulanmış olay olarak sunulmamıştır.*
+
+Kaynaklar: [Google Code kapanış duyurusu](https://opensource.googleblog.com/2015/03/farewell-to-google-code.html) · [Google Code arşivi](https://code.google.com/archive/about) · [Gitorious arşiv duyurusu](https://gitorious.wordpress.com/) · [Microsoft CodePlex kapanış duyurusu](https://devblogs.microsoft.com/bharry/shutting-down-codeplex/)

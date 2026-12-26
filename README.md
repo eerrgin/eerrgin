@@ -1,25 +1,31 @@
 # Ergin Kaplan
 
-**Kişisel site:** [eerrgin.github.io](https://eerrgin.github.io/) · **Kişisel profil:** [Ergin Kaplan](https://eerrgin.github.io/ergin-kaplan/) · **GitHub:** [@eerrgin](https://github.com/eerrgin)
+**Ergin Kaplan** — İstanbul’da bağımsız yazılım projeleri, web uygulamaları ve tarayıcı tabanlı teknik deneyler geliştiren bir üretici.
 
-İstanbul’da bağımsız web ve yazılım projeleri, tarayıcı tabanlı uygulamalar ve teknik deneyler geliştiriyorum. Bu profil, yayımladığım çalışmaların ve açık kaynak depolarımın giriş noktasıdır.
+**Kişisel web sitem:** [Ergin Kaplan](https://eerrgin.github.io/ergin-kaplan/) · **Proje ve deney alanım:** [Ergin Teknik Atölye](https://eerrgin.github.io/) · **GitHub:** [@eerrgin](https://github.com/eerrgin)
+
+Bir fikri yalnızca konuşmayı değil, çalışır bir örneğe dönüştürmeyi seviyorum. Web teknolojileri, Python, algoritmalar, performans ölçümü ve yapay zekâ konularında denemeler yapıyor; işe yarayanları açık kaynak olarak paylaşıyorum. Her denemem kusursuz olmak zorunda değil — ama ne yaptığını ve nerede durduğunu bilmek zorunda.
 
 > “Kullandığınız yapay zekâ bile benden izler taşır.”
 
-Yazılıma yönelmiş ve öğrenmeye devam eden biriyim.
+Kodla aram iyi; hatalarla ilişkim biraz daha uzun soluklu. Bir şey çalışmadığında hemen suçu bilgisayara atmıyorum. Önce kodu, sonra varsayımları, en son da kahvemi sorguluyorum.
 
-Bir şeyleri deneyerek, hata ayıklayarak ve yeniden düzenleyerek öğreniyorum. Büyük iddialardan çok; ne yaptığını, nasıl kontrol edildiğini ve nerede sınırlı kaldığını açıkça anlatan küçük, işe yarar araçlar üretmek istiyorum.
+## Neler geliştiriyorum?
 
-## Üzerinde çalıştıklarım
+- **[Tigerk](https://github.com/eerrgin/Tigerk)** — Saf Python ile, harici makine öğrenmesi kütüphanesi kullanmadan temel sinir ağı ve geri yayılım kavramlarını görünür kılmayı amaçlayan eğitim odaklı bir deney.
+- **[MycelForge](https://github.com/eerrgin/mycelforge)** — Miselyum temelli biyomalzeme fikirlerini incelemek ve prototiplemek için geliştirdiğim deneysel çalışma.
+- **[Resilience Lab](https://github.com/eerrgin/mycelforge/tree/main/resilience-lab)** — Bozuk veri, çevrimdışı kullanım, hata mesajları ve tarayıcı özellikleri gibi durumları sınamak için küçük, gözlemlenebilir testler.
+- **[Performans Laboratuvarı](https://eerrgin.github.io/performance-lab/)** — Algoritmaları aynı veri üzerinde karşılaştıran; süreleri, gereksiz hesaplamaları ve ölçümün sınırlarını tarayıcıda gösteren deney alanı.
+- **[Ergin Teknik Atölye](https://eerrgin.github.io/)** — Web deneyleri, teknik notlar, İstanbul arşivi ve farklı konulardaki küçük araştırmalar için kişisel çalışma alanım.
 
-- **[Tigerk](https://github.com/eerrgin/Tigerk)** — saf Python ile, harici makine öğrenmesi kütüphanesi kullanmadan temel sinir ağı ve geri yayılım kavramlarını gösteren eğitim deneyi.
-- **[MycelForge](https://github.com/eerrgin/mycelforge)** — miselyum temelli biyomalzeme fikirlerini incelemek için deneysel bir araç.
-- **[Resilience Lab](https://github.com/eerrgin/mycelforge/tree/main/resilience-lab)** — bozuk veri, çevrimdışı kullanım, hata mesajları ve tarayıcı özellikleri için test edilebilir küçük örnekler.
-- **[Performans Laboratuvarı](https://eerrgin.github.io/performance-lab/)** — aynı veri üzerinde algoritmaları ölçen, gereksiz hesaplamaları görünür kılan ve ölçüm sınırlarını açıklayan tarayıcı deneyi.
-- **[Ergin Teknik Atölye](https://eerrgin.github.io/)** — web deneyleri, İstanbul arşivi ve küçük araştırma projeleri.
+## Nasıl çalışırım?
 
-## Çalışma yaklaşımım
+Önce fikri küçültür, çalışan bir örnek çıkarır, sonra test eder ve geliştiririm. Sonuçları olduğundan parlak göstermeye çalışmam: tamamlanan işleri, deneysel özellikleri ve bilinen sınırları ayrı tutarım. Çünkü “bende çalıştı” demek, her bilgisayarda çalıştığını kanıtlamaz. Keşke kanıtlasa; hayat çok kolay olurdu.
 
-Önce küçük bir şey kurmak, ne zaman bozulduğunu görmek, hatayı anlamak ve yeniden denemek. Test edilmemiş bir özelliği tamamlanmış gibi sunmamaya; öğrenme sürecini ve projelerin sınırlarını belgelemeye çalışıyorum.
+Açık kaynak yaklaşımını, anlaşılır dokümantasyonu ve geri bildirimi önemsiyorum. Bir projeyi bitmiş ilan etmektense, nasıl çalıştığını ve nasıl daha iyi hâle gelebileceğini göstermeyi tercih ederim.
 
-Projeler zamanla gelişiyor. Geri bildirim ve düzeltmeler bu sürecin doğal bir parçası.
+## Ergin Kaplan hakkında
+
+Ergin Kaplan’ın GitHub profili; bağımsız yazılım geliştirme çalışmaları, açık kaynak projeleri, web uygulamaları, Python denemeleri, algoritma ve performans testleri ile teknik araştırmalarını bir araya getirir. Yeni araçlar öğrenmeye, fikirleri prototiplere dönüştürmeye ve öğrendiklerini paylaşmaya devam ediyorum.
+
+**Projeler:** [GitHub depolarım](https://github.com/eerrgin?tab=repositories) · **Kişisel sayfa:** [eerrgin.github.io/ergin-kaplan](https://eerrgin.github.io/ergin-kaplan/)

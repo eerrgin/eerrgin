@@ -6,7 +6,7 @@
 
 Bir fikri yalnızca konuşmayı değil, çalışır bir örneğe dönüştürmeyi seviyorum. Web teknolojileri, Python, Rust, algoritmalar, performans ölçümü ve yapay zekâ konularında denemeler yapıyorum. Lisansı ve kapsamı açıkça belirlenmiş çalışmalarımı açık kaynak olarak paylaşıyor; diğer depolarda kullanım koşullarını ayrıca belirtiyorum. Her denemem kusursuz olmak zorunda değil — ama ne yaptığını ve nerede durduğunu bilmek zorunda.
 
-> “Kullandığınız yapay zekâ bile benden izler taşıyor olabilir.”
+> “Önce küçük bir örnek, sonra biraz daha iyi bir sürüm.”
 
 Kodla aram iyi; hatalarla ilişkim biraz daha uzun soluklu. Bir şey çalışmadığında hemen suçu bilgisayara atmıyorum. Önce kodu, sonra varsayımları, en son da kahvemi sorguluyorum.
 
@@ -44,35 +44,31 @@ Ergin Kaplan’ın GitHub profili; bağımsız yazılım geliştirme çalışmal
 
 
 
-## Ben Ergin Kaplan — Hobbes OS/2'den GitHub'a
+## Ben Ergin Kaplan — Eski platformlardan GitHub'a
 
-Ben Ergin Kaplan. Burada gördüğünüz projelerin arkasında bir gecede ortaya çıkmış bir yazılım hikâyesi yok. Yolum; Hobbes OS/2'nin yazılım arşivi ve topluluk kültüründen Google Code'a, Gitorious'tan CodePlex'e, oradan bugünkü durağım GitHub'a uzandı. Platformlar değişti; ben de arada kendimi, kodumu ve sabrımı güncelledim.
+Ben Ergin Kaplan. Yazılım geliştirme yolculuğum tek bir araçla ya da tek bir platformla başlamadı. Yıllar içinde eski yazılım arşivlerini, proje sayfalarını ve geliştirici topluluklarını takip ettim; bugün çalışmalarımı ağırlıklı olarak GitHub'da topluyorum. Platformlar değişse de merakım aynı kaldı: Bir fikri deneyip çalışan, anlaşılır bir şeye dönüştürmek.
 
-Hobbes OS/2 tarafı benim için eski yazılımların, küçük araçların ve paylaşım kültürünün izini sürmek demekti. Google Code döneminde proje sayfaları, sürüm geçmişleri, hata kayıtları ve dokümantasyonla daha fazla haşır neşir oldum. Gitorious'ta Git tabanlı iş birliği fikri iyice yerine oturdu. CodePlex ise Microsoft çevresindeki açık kaynak projelerini keşfetmek için ayrı bir duraktı.
+Hobbes OS/2 arşivi, Google Code, Gitorious ve CodePlex gibi eski duraklar yazılım dünyasının paylaşım kültürünü hatırlatıyor. Google Code 2016'da kapandı, Gitorious.org 2015'te kapanış sürecine girdi ve CodePlex 2017'de kapandı. Bu değişimler bana basit bir alışkanlığın değerini gösteriyor: Kodu yedeklemek, dokümantasyonu saklamak ve lisansı baştan açıkça belirtmek. Bir ZIP dosyasının yıllar sonra tek sağlam hatıra olması pek romantik değil; ama işe yarıyor.
 
-Sonra dijital dünyanın klasik cümlesi geldi: “Bu hizmet artık kapanıyor.” Google Code 2016'da kapandı; Gitorious.org 2015'te kapanışa gidip salt okunur arşiv olarak korunmaya çalışıldı; CodePlex ise 2017'de kapandı. İnsan o günlerde şunu öğreniyor: Kodunu yedekle, belgelerini sakla, lisansını açık yaz ve tek bir platforma sonsuza kadar güvenme. Bulut dediğin şey de bazen yağmur gibi; bir bakmışsın servis gitmiş, elinde sadece şemsiye niyetine bir ZIP dosyası kalmış.
+### Eski geliştirici günlerinden küçük bir tebessüm
 
-### Eski günlerden birkaç “Ergin klasiği”
+Aşağıdaki kısa sahneler belirli bir platformda yaşandığı doğrulanmış olaylar değil; eski yazılım topluluklarının tanıdık hâllerinden esinlenen, açıkça mizahi kurmaca notlar:
 
-Küçük bir dürüstlük notu: Aşağıdaki sahneler, o dönemin geliştirici ruhundan esinlenen, benim ağzımdan yazılmış mizahi kurmaca hatıralardır. Belirli bir platformda gerçekten yaşandığını iddia ettiğim tarihsel olaylar veya doğrulanmış kişisel kayıtlar değiller. Ama eski kodla uğraşanların yüzünde tanıdık bir gülümseme bırakabilir:
+- Bir projeyi yayımladıktan sonra README dosyasını koddan daha sık güncellediğimizi fark etmek. Bazen en hareketli geliştirme alanı açıklama bölümü oluyor.
+- “Bende çalışıyor” cümlesini yazıp ardından kendi bilgisayarında da hatayı görmek. O gün test planına bir madde daha ekleniyor: Önce bir kez daha çalıştır.
+- Eski bir ZIP arşivini açıp dosya adlarına bakarken, hangi sürümün son sürüm olduğunu anlamaya çalışmak. Sonunda en yeni dosyanın adının gerçekten “son-son-gerçek” olmadığını ummak.
+- Salt okunur bir arşivde Commit düğmesini aramak. El alışkanlığı; insan bazen olmayan düğmeye bile tıklayacak gibi oluyor.
 
-- Bir projeyi yükleyip sayfayı yenilediğimde, kodun çalışmasından önce açıklama dosyasının benden daha çok ilgi gördüğünü fark ettiğim günler oldu diyelim. README'yi güncellemek bazen yazılımı güncellemekten daha uzun sürüyordu.
-- Bir hata raporuna “Bende çalışıyor” yazıp sonra kendi bilgisayarımda da çalışmadığını görmüşüm gibi düşünün. O an anladım: “Bende çalışıyor” teknik test değil, geliştiricinin kendine söylediği küçük bir duaymış.
-- Bir arşivi indirip içinden çıkan dosya adlarına bakarken “Bunu ben mi yazdım, yoksa ZIP dosyası benden intikam mı alıyor?” diye düşündüğüm bir sahne de var. Eski projelerde en gelişmiş özellik bazen dosyanın hangi klasörde olduğunu hatırlayabilmekti.
-- Bir platform salt okunur moda geçince elim refleksle Commit düğmesi arıyor. Düğme yok. Ben yine de ekrana baktım; belki utanır da geri gelir diye.
+### Telif ve lisans konusunda öğrendiklerim
 
-Bunlar kurmaca küçük skeçler; gerçek olan tarafı ise eski platformlarda öğrenmenin, denemenin, hata ayıklamanın ve başkalarının ürettiklerinden ilham almanın geliştiriciyi büyütmesi.
+Telif ve lisans konusu yazılım geliştirmede küçük bir ayrıntı değil. Kaynağı ve lisansı belirsiz kodu, görseli, yazı tipini veya kütüphaneyi izinsiz kullanmak bir projeyi durdurabilir; doğru lisans seçimi, atıflar ve bağımlılık kayıtları ise çalışmanın daha güvenilir ve sürdürülebilir olmasına yardımcı olur.
 
-### Telif ve lisans: kimi tökezletir, kimi ileri taşır
+Ben de projelerimde lisans kapsamını açık yazmaya, üçüncü taraf bileşenlerin koşullarını kontrol etmeye ve emin olmadığım bir içeriği kendi üretimim gibi göstermemeye çalışıyorum. Her depom aynı lisansa sahip değil; bu yüzden kullanım koşullarını proje bazında kontrol etmek gerekiyor.
 
-Yazılım dünyasında telif ve lisans meselesi bazen bir projeyi büyütür, bazen de geliştiricinin önüne ciddi engeller çıkarır. Lisansı belirsiz kodu “internette buldum, demek ki serbest” diye kullanmak; izinsiz görsel, font veya kütüphane eklemek; lisans şartlarını ve atıfları görmezden gelmek, kaldırma taleplerine, hukuki masraflara, itibar kaybına ve projenin durmasına kadar gidebilir. Buna karşılık lisansını baştan doğru seçen, bağımlılıklarını belgeleyen, katkı ve atıf kurallarına uyan geliştirici güven kazanır; başkalarının katkı vermesini ve projenin büyümesini kolaylaştırır.
+Bugün GitHub'da bağımsız yazılım projelerimi, deneysel çalışmalarımı ve teknik notlarımı paylaşıyorum. Her şey kusursuz ya da tamamlanmış değil; deneysel olanı deneysel, tamamlananı tamamlanmış olarak göstermeyi tercih ediyorum. Yeni başlayanların da projelere bakıp “Ben bunu deneyebilirim” diyebilmesi benim için önemli.
 
-Benim çıkardığım ders basit: Bir kod parçasını bulmak, onu her şekilde kullanma hakkı vermez. Lisans dosyası süs değil; projenin kullanım kurallarını anlatan tabeladır. Tabelayı koymazsan herkes kendi yolunu doğru sanabilir. Ben de projelerimde kodun, görsellerin, fontların ve üçüncü taraf bileşenlerin haklarını ayrı ayrı gözetmeye; emin olmadığım şeyi kendi eserim gibi sunmamaya çalışıyorum.
+Kısacası, araçlar ve platformlar değişiyor. Ben de öğrenmeye, denemeye ve ürettiklerimi daha anlaşılır hâle getirmeye devam ediyorum. Eski arşivlerden bugüne kalan en kullanışlı alışkanlık hâlâ aynı: Önce yedek al. :)
 
-Bugün GitHub'da bağımsız projelerimi, deneysel çalışmalarımı, teknik notlarımı ve uygun lisansla paylaşabildiğim üretimlerimi bir araya getiriyorum. Meselem yalnızca çok depo açmak değil; çalışan, anlaşılır, belgelenmiş ve mümkün olduğunca dürüst projeler ortaya koymak. Öğrencileri ve yeni başlayanları korkutmak değil, “Ben de deneyebilirim” dedirtmek istiyorum.
-
-Kısacası: Eski platformlar kapandı, bazı bağlantılar 404 oldu, bazı ZIP'ler tarihe karıştı. Ama merak hâlâ ayakta. Ben Ergin Kaplan; bugün GitHub'dayım. Yarın başka bir araç çıkar, onu da kurcalarız. Yeter ki önce yedeğini alalım. :)
-
-*Not: Platformların tarihleri ve kapanış süreçleri kaynaklara dayanır. “Ergin klasiği” başlıklı sahneler ise açıkça mizahi kurmacadır; gerçek anı veya doğrulanmış olay olarak sunulmamıştır.*
+*Not: Platformların kapanış tarihleri kaynaklara dayanır. Yukarıdaki kısa geliştirici sahneleri mizahi kurmacadır; gerçek kişisel anı veya doğrulanmış olay olarak sunulmamıştır.*
 
 Kaynaklar: [Google Code kapanış duyurusu](https://opensource.googleblog.com/2015/03/farewell-to-google-code.html) · [Google Code arşivi](https://code.google.com/archive/about) · [Gitorious arşiv duyurusu](https://gitorious.wordpress.com/) · [Microsoft CodePlex kapanış duyurusu](https://devblogs.microsoft.com/bharry/shutting-down-codeplex/)
